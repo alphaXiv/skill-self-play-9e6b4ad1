@@ -10,7 +10,7 @@ spec:
       containers:
         - name: reproduction
           image: vllm/vllm-openai:v0.20.0
-          command: ["bash", "-c", "$ORX_SCRIPT"]
+          command: ["bash", "-lc", "eval \"$ORX_SCRIPT\""]
           resources:
             requests:
               nvidia.com/gpu: "1"
