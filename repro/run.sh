@@ -90,7 +90,7 @@ export QWEN3_4B_MODEL_PATH=/work/models/Qwen3-4B-Instruct-2507
 python3 -m tool_call.validate_api_bank --data_dir benchmarks/API-Bank
 
 if [[ "$MODE" == "smoke" ]]; then
-  python3 repro/smoke.py
+  python3 -m repro.smoke
 else
   export SKILL_SP_NUM_ITERATIONS="$NUM_ITERATIONS"
   export SKILL_SP_QUESTIONER_MAX_STEPS="$QUESTIONER_STEPS"
@@ -136,7 +136,7 @@ else
   fi
 
   bash train-tool-call-skill-qwen3-4b.sh
-  python3 repro/summarize.py
+  python3 -m repro.summarize
 fi
 
 end_epoch=$(date +%s)
