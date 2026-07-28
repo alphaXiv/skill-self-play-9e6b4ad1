@@ -13,11 +13,11 @@ spec:
           command: ["bash", "-lc", "eval \"$ORX_SCRIPT\""]
           resources:
             requests:
-              nvidia.com/gpu: "1"
-              cpu: "16"
-              memory: "64Gi"
+              nvidia.com/gpu: "8"
+              cpu: "120"
+              memory: "900Gi"
             limits:
-              nvidia.com/gpu: "1"
+              nvidia.com/gpu: "8"
           volumeMounts:
             - name: work
               mountPath: /work
@@ -26,8 +26,8 @@ spec:
       volumes:
         - name: work
           emptyDir:
-            sizeLimit: "120Gi"
+            sizeLimit: "300Gi"
         - name: dshm
           emptyDir:
             medium: Memory
-            sizeLimit: "32Gi"
+            sizeLimit: "256Gi"
