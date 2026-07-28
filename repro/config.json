@@ -4,7 +4,7 @@
   "released_repo_commit": "bb693c89fee66e1f824d6a777759a49b7a295a83",
   "model_id": "Qwen/Qwen3-4B-Instruct-2507",
   "model_revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
-  "seed": 1,
+  "seed": 2,
   "num_iterations": 1,
   "questioner_steps": 2,
   "solver_steps": 5,
