@@ -1,6 +1,6 @@
 {
-  "arm": "baseline-smoke",
-  "mode": "smoke",
+  "arm": "skill-conditioned",
+  "mode": "skill",
   "released_repo_commit": "bb693c89fee66e1f824d6a777759a49b7a295a83",
   "model_id": "Qwen/Qwen3-4B-Instruct-2507",
   "model_revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
