@@ -15,7 +15,7 @@
   "solver_probes": 4,
   "solver_pool_target": 512,
   "dynamic_target_groups": 64,
-  "solver_actor_global_batch_size": 128,
+  "solver_actor_global_batch_size": 64,
   "generation_samples_per_shard": 128,
   "skill_ratio": 0.0,
   "explore_ratio": 1.0,
