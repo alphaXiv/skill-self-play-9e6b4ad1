@@ -21,7 +21,12 @@ from typing import Any, Dict, Optional
 
 import torch
 from einops import rearrange
-from flash_attn.bert_padding import index_first_axis, pad_input, unpad_input
+try:
+    from flash_attn.bert_padding import index_first_axis, pad_input, unpad_input
+except ImportError:
+    # The bounded reproduction uses dense SDPA batches so these padding-free
+    # helpers are intentionally unavailable in the runtime image.
+    index_first_axis = pad_input = unpad_input = None
 from torch import nn
 from torch.distributed.fsdp import FullyShardedDataParallel as FSDP
 
