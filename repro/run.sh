@@ -16,6 +16,7 @@ nvidia-smi --query-gpu=index,name,memory.total,driver_version --format=csv,nohea
 
 python3 -m pip install --no-cache-dir --ignore-installed blinker==1.9.0
 python3 -m pip install --no-cache-dir -r repro/requirements-runtime.txt
+ln -sf "$(command -v python3)" /usr/local/bin/python
 
 eval "$(
 python3 - <<'PY'
