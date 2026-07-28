@@ -48,10 +48,10 @@ The headline score is the unweighted mean of the same seven subsets used in the 
 
 Skill-SP had a larger mean gain on four of seven subsets—API-Bank L2, BFCL JavaScript, Python, and Live—while unguided led on API-Bank L1/L3 and BFCL Java. Both methods improved most consistently on API-Bank L3 and BFCL Python, suggesting the tiny five-step update learned real task behavior rather than only formatting.
 
-| Claim | Paper | Observed | Assessment |
-| --- | ---: | ---: | --- |
-| Valid/contract/frontier yield | Skill-SP higher | −0.29 / −5.47 / −1.51 points | Inconclusive under this bounded setup; direction not aligned |
-| Solver improvement | +6.5 Skill-SP vs +3.9 unguided | +1.46 vs +0.96 | Directionally aligned; wide two-seed uncertainty |
+| Claim | Paper | Observed | Assessment | Compute cost |
+| --- | ---: | ---: | --- | --- |
+| Valid/contract/frontier yield | Skill-SP higher | −0.29 / −5.47 / −1.51 points | Inconclusive under this bounded setup; direction not aligned | 2 seeds/arm; integrated formal runs below |
+| Solver improvement | +6.5 Skill-SP vs +3.9 unguided | +1.46 vs +0.96 | Directionally aligned; wide two-seed uncertainty | 8 GPUs × 19.5–21.5 min per arm/seed |
 
 ## Compute, limitations, and reproducibility
 
