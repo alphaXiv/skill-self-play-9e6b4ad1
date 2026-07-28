@@ -5,9 +5,16 @@ cd "$(dirname "$0")/.."
 start_epoch=$(date +%s)
 echo "REPRO_START_UTC=$(date -u +%Y-%m-%dT%H:%M:%SZ)"
 echo "REPRO_GIT_COMMIT=$(git rev-parse HEAD)"
-echo "REPRO_CONFIG=$(python3 -c 'import json; print(json.dumps(json.load(open(\"repro/config.json\")), sort_keys=True))')"
+config_json=$(python3 - <<'PY'
+import json
+
+print(json.dumps(json.load(open("repro/config.json", encoding="utf-8")), sort_keys=True))
+PY
+)
+echo "REPRO_CONFIG=$config_json"
 nvidia-smi --query-gpu=index,name,memory.total,driver_version --format=csv,noheader
 
+python3 -m pip install --no-cache-dir --ignore-installed blinker==1.9.0
 python3 -m pip install --no-cache-dir -r repro/requirements-runtime.txt
 
 eval "$(
