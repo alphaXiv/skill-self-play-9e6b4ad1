@@ -572,7 +572,9 @@ PY
     explore_induction_count=$(count_json_samples "$explore_induction_path")
 fi
 
-if [[ "$explore_induction_count" -le 0 ]]; then
+if [[ "$run_induction" != "1" ]]; then
+    echo "Skill induction is disabled for this arm; leaving the skill library unchanged."
+elif [[ "$explore_induction_count" -le 0 ]]; then
     echo "No explore samples remain for skill induction after removed-problem filtering; skill library unchanged."
 else
     echo "Inducing new skills from $explore_induction_count newly accepted explore samples"
