@@ -344,6 +344,7 @@ else
             --cumulative_output "$skill_solver_pool_path" \
             --removed_problem_output "$removed_problem_output" \
             --data_source skill \
+            --keep_result_files \
             --log_wandb \
             "${refinement_extra_args[@]}" \
             "${upload_extra_args[@]}"
@@ -411,6 +412,7 @@ else
             --cumulative_output "$explore_solver_pool_path" \
             --removed_problem_output "$removed_problem_output" \
             --data_source explore \
+            --keep_result_files \
             --log_wandb \
             "${upload_extra_args[@]}"
 

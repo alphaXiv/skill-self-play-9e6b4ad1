@@ -38,7 +38,7 @@ export SKILL_SP_ENABLED=1
 skill_library_path=${SKILL_SP_LIBRARY_PATH:-${STORAGE_PATH}/skill_library/skills.json}
 skill_library_path=$(python3 -c 'import sys; from skill_library.library import ensure_skill_library; print(ensure_skill_library(sys.argv[1]))' "$skill_library_path")
 export SKILL_SP_LIBRARY_PATH="$skill_library_path"
-export SKILL_SP_EXPLORE_QUESTIONER_MODEL_PATH="$Base_model"
+export SKILL_SP_EXPLORE_QUESTIONER_MODEL_PATH="${SKILL_SP_EXPLORE_QUESTIONER_MODEL_PATH:-$Base_model}"
 
 echo "Model_abbr: $Model_abbr"
 echo "Lengths: prompt=$max_prompt_length response=$max_response_length generate=$generate_max_tokens evaluate=$evaluate_max_tokens reward=$reward_max_tokens max_num_batched_tokens=$max_num_batched_tokens"
