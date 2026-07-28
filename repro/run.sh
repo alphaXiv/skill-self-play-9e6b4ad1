@@ -130,7 +130,7 @@ else
   export SKILL_SP_SOLVER_VAL_BEFORE_TRAIN=false
   export SKILL_SP_SOLVER_VAL_FREQ=-1
   export SKILL_SP_VLLM_SHARD_MAX_ATTEMPTS=1
-  export SKILL_SP_TRAINER_EXTRA_ARGS="data.seed=$SEED"
+  export SKILL_SP_TRAINER_EXTRA_ARGS="data.seed=$SEED worker.actor.model.attn_implementation=sdpa"
 
   if [[ "$MODE" == "unguided" ]]; then
     export SKILL_SP_EXPLORE_QUESTIONER_MODEL_PATH="${STORAGE_PATH}/models/qwen3-4b-ins_questioner_v1/global_step_${QUESTIONER_STEPS}/actor/huggingface"
