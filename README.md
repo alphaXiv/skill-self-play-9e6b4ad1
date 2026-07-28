@@ -15,7 +15,7 @@ used 1,024 proposals and five eight-group solver updates per arm/seed, and
 evaluated API-Bank Levels 1–3 plus BFCL JavaScript, Python, Java, and Live at
 avg@2. This is downscaled from five iterations and 8,000 proposals per
 iteration. Runs used Kubernetes on NVIDIA RTX PRO 6000 Blackwell GPUs, with 16
-GPUs peak concurrent and 2.30 elapsed campaign hours.
+GPUs peak concurrent and 2.209151 observed campaign hours.
 
 [Read the illustrated report](reports/skill-sp-reproduction/report.md) ·
 [Explore the self-contained notebook](notebooks/skill_sp_reproduction.py) ·

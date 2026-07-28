@@ -167,7 +167,7 @@ def _(mo):
     - Two proposer steps, four probes, five solver steps, five rollouts.
     - API-Bank Levels 1–3 plus BFCL JavaScript, Python, Java, and Live, avg@2.
     - Kubernetes; NVIDIA RTX PRO 6000 Blackwell; 16 GPUs peak concurrent;
-      2.30 elapsed campaign hours.
+      2.209151 observed campaign hours.
 
     This is not the paper's full five-iteration, 8,000-proposal-per-iteration
     schedule. The complete narrative, limitations, exact run branches, and

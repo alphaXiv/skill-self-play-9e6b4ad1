@@ -97,6 +97,6 @@
     "backend": "Kubernetes",
     "gpu_model": "NVIDIA RTX PRO 6000 Blackwell",
     "peak_gpu_count": 16,
-    "campaign_wall_hours": 2.3
+    "campaign_wall_hours": 2.209151
   }
 }
