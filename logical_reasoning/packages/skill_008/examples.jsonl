@@ -1,0 +1,1 @@
+{"example": "Start with ten true constraints for a four-house grid. Remove one constraint at a time whenever the remaining set still has exactly one solution, and repeat until a full pass removes nothing.", "example_notes": "This is a construction algorithm, not permission to invent verifier code; use the repository's fixed `count_solutions` implementation."}

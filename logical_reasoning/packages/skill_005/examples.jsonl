@@ -1,0 +1,1 @@
+{"example": "Make Name=Ada next to Drink=Tea and Drink=Tea next to Hobby=Chess. Add `not_house(Name=Ada, House 3)` or one directional clue to choose the intended orientation.", "example_notes": "Check that `next_to` remains symmetric and that the complete clue set has exactly one solution."}

@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "fixed_limit": 1,
+  "preferred_types": ["same_house", "directly_left_of", "left_of", "next_to"],
+  "seed_steps": [
+    {
+      "op": "component_bridge",
+      "params": {"component_width": 2, "relation": "directly_left_of"}
+    }
+  ],
+  "prune": true,
+  "ensure_relation_diversity": true,
+  "validation": {
+    "required_types": ["same_house", "directly_left_of"],
+    "minimum_type_counts": {"same_house": 2, "directly_left_of": 1}
+  }
+}

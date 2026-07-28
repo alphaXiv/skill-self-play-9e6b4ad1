@@ -1,0 +1,1 @@
+Prefer interlocking negative clues over exhaustive exclusion lists. The intended solution should emerge from domain intersection plus all-different propagation, not from many disguised fixed assignments.

@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "fixed_limit": 2,
+  "preferred_types": ["fixed", "same_house", "not_house"],
+  "seed_steps": [
+    {
+      "op": "anchored_component",
+      "params": {"anchors": 2, "component_width": 2}
+    }
+  ],
+  "prune": true,
+  "ensure_relation_diversity": true,
+  "validation": {
+    "required_types": ["fixed", "same_house"],
+    "minimum_type_counts": {"fixed": 1, "same_house": 1}
+  }
+}

@@ -1,0 +1,1 @@
+{"example": "Link Name=Ada with Drink=Tea and Drink=Tea with Hobby=Chess, but do not directly link Ada with Chess. A separate ordering clue places one member and therefore the full component.", "example_notes": "Use varied neutral attributes. The inference should require transitive same-house closure."}

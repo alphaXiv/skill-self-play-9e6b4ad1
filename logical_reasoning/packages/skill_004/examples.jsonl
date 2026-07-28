@@ -1,0 +1,1 @@
+{"example": "Use `left_of(Name=Ada, Drink=Tea)` and `left_of(Drink=Tea, Hobby=Chess)`, then exclude Ada from House 2 and Chess from House 3 so the chain is squeezed into one placement.", "example_notes": "Use only supported `left_of` and `not_house` constraints, and verify that broad ordering is sufficient for uniqueness."}

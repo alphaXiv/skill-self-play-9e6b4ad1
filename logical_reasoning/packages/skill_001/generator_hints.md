@@ -1,0 +1,1 @@
+Start from a complete hidden grid. Use at most two fixed anchors, add cross-attribute same-house links, and retain at least one genuinely inferred cell per attribute. Reject clue sets that are unique only because nearly every cell is fixed.

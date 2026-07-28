@@ -1,0 +1,1 @@
+{"example": "Component A links Name=Ada with Drink=Tea; component B links Hobby=Chess with Pet=Cat. A `directly_left_of(Drink=Tea, Pet=Cat)` bridge transfers the position of one component to the other.", "example_notes": "Verify that both components and the bridge are necessary to obtain a unique full grid."}

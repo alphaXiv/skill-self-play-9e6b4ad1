@@ -1,0 +1,1 @@
+{"example": "For a three-house grid, fix Name=Ada in House 1, link Ada with Drink=Tea, and link Name=Ben with Drink=Water. Let all-different elimination place the remaining name and drink.", "example_notes": "The pattern must leave cells to infer. Vary all entities and verify that the structured constraints have exactly one solution."}

@@ -1,0 +1,1 @@
+{"example": "In four houses, exclude Name=Ada from Houses 1 and 4, exclude Drink=Tea from House 3, and state that Ada is not in the same house as Tea. Additional exclusions force one endpoint, which then forces the other.", "example_notes": "All exclusions must agree with the hidden grid and the final clue set must have one solution."}

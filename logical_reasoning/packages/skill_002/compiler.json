@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "fixed_limit": 1,
+  "preferred_types": ["directly_left_of", "same_house", "left_of"],
+  "seed_steps": [
+    {
+      "op": "directed_chain",
+      "params": {"length": 3, "anchor_end": true}
+    }
+  ],
+  "prune": true,
+  "ensure_relation_diversity": true,
+  "validation": {
+    "required_types": ["directly_left_of"],
+    "minimum_type_counts": {"directly_left_of": 2}
+  }
+}

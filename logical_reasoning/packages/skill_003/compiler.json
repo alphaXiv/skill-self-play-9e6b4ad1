@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "fixed_limit": 1,
+  "preferred_types": ["same_house", "left_of", "not_house"],
+  "seed_steps": [
+    {
+      "op": "same_house_chain",
+      "params": {"width": 3}
+    }
+  ],
+  "prune": true,
+  "ensure_relation_diversity": true,
+  "validation": {
+    "required_types": ["same_house"],
+    "minimum_type_counts": {"same_house": 2}
+  }
+}

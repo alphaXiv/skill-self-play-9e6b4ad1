@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "fixed_limit": 1,
+  "preferred_types": ["not_house", "not_same_house", "same_house"],
+  "seed_steps": [
+    {
+      "op": "negative_domain",
+      "params": {"exclusions": 2, "add_not_same": true}
+    }
+  ],
+  "prune": true,
+  "ensure_relation_diversity": true,
+  "validation": {
+    "required_types": ["not_house", "not_same_house"],
+    "minimum_type_counts": {"not_house": 2, "not_same_house": 1}
+  }
+}

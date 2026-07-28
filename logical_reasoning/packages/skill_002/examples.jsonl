@@ -1,0 +1,1 @@
+{"example": "Create `directly_left_of(Name=Ada, Drink=Tea)` and `directly_left_of(Drink=Tea, Hobby=Chess)`, then anchor Hobby=Chess through a same-house value fixed in House 3.", "example_notes": "Use valid entities from the hidden grid and verify that the chain has only one legal start."}

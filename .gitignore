@@ -1,0 +1,30 @@
+# Python bytecode and interpreter cache
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local environment files
+.env
+.env.*
+!.env.example
+
+# Runtime logs, experiment trackers, and generated outputs
+*.log
+wandb/
+runs/
+outputs/
+checkpoints/
+artifacts/
+
+# Local datasets and download metadata
+local_datasets/
+local_datasets/**/.cache/
+
+# Runtime skill library when STORAGE_PATH is not set
+skill_library/skills.json
+
+# Scratch notes and run summaries
+temp/

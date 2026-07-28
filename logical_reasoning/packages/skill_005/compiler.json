@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "fixed_limit": 0,
+  "preferred_types": ["next_to", "not_house", "left_of"],
+  "seed_steps": [
+    {
+      "op": "adjacency_chain",
+      "params": {"length": 3, "asymmetry": "left_of"}
+    }
+  ],
+  "prune": true,
+  "ensure_relation_diversity": true,
+  "validation": {
+    "required_types": ["next_to", "left_of"],
+    "minimum_type_counts": {"next_to": 2, "left_of": 1}
+  }
+}

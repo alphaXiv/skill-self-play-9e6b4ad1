@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "fixed_limit": 2,
+  "preferred_types": ["same_house", "left_of", "next_to", "not_house", "directly_left_of"],
+  "seed_steps": [],
+  "prune": true,
+  "ensure_relation_diversity": true,
+  "validation": {
+    "required_types": [],
+    "minimum_type_counts": {}
+  }
+}

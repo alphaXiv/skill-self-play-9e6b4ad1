@@ -1,0 +1,1 @@
+Record `fixed` positions first, propagate `same_house` equalities, and run all-different elimination after every assignment. Do not guess while a column or entity has a singleton domain. Check the completed grid against every constraint.

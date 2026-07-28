@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "fixed_limit": 1,
+  "preferred_types": ["left_of", "not_house", "same_house"],
+  "seed_steps": [
+    {
+      "op": "order_sandwich",
+      "params": {"chain_length": 3, "exclusions": 1}
+    }
+  ],
+  "prune": true,
+  "ensure_relation_diversity": true,
+  "validation": {
+    "required_types": ["left_of", "not_house"],
+    "minimum_type_counts": {"left_of": 2, "not_house": 1}
+  }
+}

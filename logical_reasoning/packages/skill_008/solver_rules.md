@@ -1,0 +1,1 @@
+Expect a compact clue set. Normalize all relations, propagate each deduction fully, and revisit every remaining clue after a domain shrinks because few clues may carry several interacting consequences.
